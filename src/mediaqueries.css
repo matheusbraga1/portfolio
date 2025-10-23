@@ -6,9 +6,18 @@
     .about-containers {
         flex-wrap: wrap;
     }
+    section {
+        margin: 0 6rem;
+        padding-inline: 4rem;
+    }
 }
 
 @media screen and (max-width: 1200px) {
+    nav {
+        height: auto;
+        margin: 1rem 5%;
+        padding: 1.1rem 1.75rem;
+    }
     #desktop-nav {
         display: none;
     }
@@ -29,6 +38,8 @@
     }
     section {
         margin: 0 5%;
+        padding: 5vh 0;
+        padding-inline: 2.5rem;
     }
     .section__pic-container {
         width: 275px;
@@ -41,8 +52,13 @@
 }
 
 @media screen and (max-width: 600px) {
-    #contact, footer {
-        height: 40vh;
+    nav {
+        margin: 1rem 1.5rem;
+        padding: 1rem 1.35rem;
+    }
+    #contact {
+        min-height: 50vh;
+        padding-bottom: 6vh;
     }
     #profile {
         height: 83vh;
@@ -54,6 +70,7 @@
     footer nav {
         height: fit-content;
         margin-bottom: 2rem;
+        padding: 0;
     }
     .about-containers, .contact-info-upper-container, .btn-container {
         flex-wrap: wrap;
@@ -75,6 +92,10 @@
         gap: 0.5rem;
         text-align: center;
     }
+    section {
+        margin: 0 1.5rem;
+        padding-inline: 1.5rem;
+    }
     .section__pic-container {
         width: auto;
         height: 46vw;
@@ -88,5 +109,9 @@
     }
     .text-container {
         text-align: justify;
+    }
+    footer {
+        margin: 3rem 1.5rem 0;
+        padding: 2.5rem 0 2rem;
     }
 }
