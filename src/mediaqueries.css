@@ -15,7 +15,7 @@
 @media screen and (max-width: 1200px) {
     nav {
         height: auto;
-        margin: 1rem 5%;
+        margin: 1rem 5% 2.5rem;
         padding: 1.1rem 1.75rem;
     }
     #desktop-nav {
@@ -45,6 +45,7 @@
         width: 275px;
         height: 275px;
         margin: 0 auto 2rem;
+        padding: 0.6rem;
     }
     .about-containers {
         margin-top: 0;
@@ -53,7 +54,7 @@
 
 @media screen and (max-width: 600px) {
     nav {
-        margin: 1rem 1.5rem;
+        margin: 1rem 1.5rem 1.75rem;
         padding: 1rem 1.35rem;
     }
     #contact {
@@ -97,9 +98,12 @@
         padding-inline: 1.5rem;
     }
     .section__pic-container {
-        width: auto;
-        height: 46vw;
+        width: 70vw;
+        height: 70vw;
+        max-width: 320px;
+        max-height: 320px;
         justify-content: center;
+        padding: 0.55rem;
     }
     .section__text__p2 {
         font-size: 1.25rem;
